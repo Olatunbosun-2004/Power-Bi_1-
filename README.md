@@ -26,7 +26,7 @@ This project explores workers' demographic, educational and financial informatio
 
 ## Project Files
 - [View Power BI Dashboard (PDF)](power%20Bi%20project_1.pdf)
-- [Download Workers Dataset (CSV)](workers_data.csv)
+- [Download Workers Dataset (CSV)](workers%20data.csv)
 - [View Dashboard Preview (PNG)](Workers_Dashboard_Preview.png)
 
 ## Conclusion
